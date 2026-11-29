@@ -102,26 +102,118 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ## CALCULATIONS
 
-### A. KVL
+### A. Verification of Kirchhoff's Voltage Law (KVL)
 
-According to KVL, **Vs = VR1 + VR2 + VR3**.
+According to KVL, the algebraic sum of all voltage drops in a closed loop is equal to the supply voltage.
 
-Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
+**Formula:**
 
-*[ Paste the KVL calculation screenshot here ]*
+Vs = VR1 + VR2 + VR3
+
+**1. Theoretical Calculation:**
+
+Given:
+
+- Supply voltage, Vs = 100 V
+- Voltage across R1 = 16.63 V
+- Voltage across R2 = 27.8 V
+- Voltage across R3 = 55.6 V
+
+Substituting the values:
+
+VR1 + VR2 + VR3
+
+= 16.63 + 27.8 + 55.6
+
+= **100.03 V**
+
+Therefore,
+
+Vs ≈ VR1 + VR2 + VR3
+
+100 V ≈ 100.03 V
+
+**2. Practical Calculation:**
+
+Given:
+
+- Supply voltage, Vs = 100 V
+- Voltage across R1 = 16.7 V
+- Voltage across R2 = 27.8 V
+- Voltage across R3 = 55.6 V
+
+Substituting the values:
+
+VR1 + VR2 + VR3
+
+= 16.7 + 27.8 + 55.6
+
+= **100.1 V**
+
+Therefore,
+
+100 V ≈ 100.1 V
+
+Hence, Kirchhoff's Voltage Law is verified.
 
 **Figure 5:** KVL calculation
 
-### B. KCL
+---
 
-According to KCL, **It = I1 + I2 + I3**.
+### B. Verification of Kirchhoff's Current Law (KCL)
 
-Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
+According to KCL, the total current entering a node is equal to the total current leaving the node.
 
-*[ Paste the KCL calculation screenshot here ]*
+**Formula:**
+
+I1 = I2 + I3
+
+**1. Theoretical Calculation:**
+
+Given:
+
+- Total current, I1 = 1.58 A
+- Branch current, I2 = 1.05 A
+- Branch current, I3 = 0.53 A
+
+Substituting the values:
+
+I1 = I2 + I3
+
+= 1.05 + 0.53
+
+= **1.58 A**
+
+Therefore,
+
+1.58 A = 1.58 A
+
+**2. Practical Calculation:**
+
+Given:
+
+- Total current, I1 = 1.58 A
+- Branch current, I2 = 1.05 A
+- Branch current, I3 = 0.53 A
+
+Substituting the values:
+
+I1 = I2 + I3
+
+= 1.05 + 0.53
+
+= **1.58 A**
+
+Therefore,
+
+1.58 A = 1.58 A
+
+Hence, Kirchhoff's Current Law is verified.
 
 **Figure 6:** KCL calculation
 
+---
+
 ## RESULT
 
-Thus, Kirchhoff's Voltage Law (KVL) and Kirchhoff's Current Law (KCL) were verified experimentally and through Proteus simulation for the given circuits.
+Thus, Kirchhoff's Voltage Law (KVL) and Kirchhoff's Current Law (KCL) were successfully verified theoretically, practically, and through Proteus simulation.
